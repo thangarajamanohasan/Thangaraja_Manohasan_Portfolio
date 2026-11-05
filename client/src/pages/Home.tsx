@@ -218,6 +218,118 @@ ${contactForm.message}
     window.location.href = mailtoLink;
   };
 
+  // Portfolio project content. Existing UI handlers and theme logic are unchanged.
+  const portfolioProjects = [
+    {
+      title: "WebCraft Creations Agency",
+      category: "Startup Project",
+      description: "Digital solutions and web development brand showcasing website, UI/UX, and business application services.",
+      stack: ["HTML", "CSS", "JavaScript"],
+      repository: "https://github.com/thangarajamanohasan/WebCraft_Creations.git",
+      demo: "https://web-craft-creations.vercel.app/",
+      icon: "Globe",
+    },
+    {
+      title: "PiriShine Facility Management",
+      category: "Business Website",
+      description: "Sri Lankan facility management website with service information, About, FAQ, contact and customer enquiries.",
+      stack: ["React", "JavaScript", "Web Design"],
+      repository: null,
+      demo: "https://pirishine.com/",
+      icon: "Globe",
+    },
+    {
+      title: "PiriShine / CleanFlow CRM",
+      category: "Business Management System",
+      description: "Laravel-based cleaning-services CRM covering customers, employees, leads, quotations, contracts, invoices, inventory and operational workflows.",
+      stack: ["Laravel", "PHP", "MySQL", "Blade"],
+      repository: null,
+      demo: null,
+      icon: "Database",
+    },
+    {
+      title: "Tea Trail Community Tours",
+      category: "Tourism Booking Platform",
+      description: "Room, travel-package and vehicle bookings with availability checks, Stripe checkout, reviews, WhatsApp confirmations and an admin dashboard.",
+      stack: ["PHP", "MySQL", "Stripe", "JavaScript"],
+      repository: null,
+      demo: null,
+      icon: "Globe",
+    },
+    {
+      title: "Autocare Hub",
+      category: "Automotive Booking System",
+      description: "Vehicle, garage and service booking platform with payment processing, invoices and management dashboards.",
+      stack: ["PHP", "MySQL", "Stripe"],
+      repository: null,
+      demo: null,
+      icon: "Wrench",
+    },
+    {
+      title: "Visual Grid Academy Attendance",
+      category: "Education Management System",
+      description: "Student and class attendance platform featuring QR check-in, teacher and class management and administrative controls.",
+      stack: ["PHP", "MySQL", "QR Codes"],
+      repository: null,
+      demo: null,
+      icon: "GraduationCap",
+    },
+    {
+      title: "Skills International Student System",
+      category: "Desktop Application",
+      description: "Windows Forms student registration and programme management software integrated with SQL Server.",
+      stack: ["C#", "WinForms", "SQL Server"],
+      repository: null,
+      demo: null,
+      icon: "Laptop",
+    },
+    {
+      title: "Student QR Attendance System",
+      category: "Automation Project",
+      description: "Browser-based QR attendance prototype for scanning, recording and tracking student attendance.",
+      stack: ["HTML", "CSS", "JavaScript", "QR Codes"],
+      repository: "https://github.com/thangarajamanohasan/StudentQRAttendance.git",
+      demo: "https://student-qr-attendance.vercel.app/",
+      icon: "Terminal",
+    },
+    {
+      title: "TVTC Registration System",
+      category: "Student Registration",
+      description: "Web-based vocational training student registration and data management system.",
+      stack: ["PHP", "MySQL", "HTML", "CSS"],
+      repository: null,
+      demo: null,
+      icon: "Database",
+    },
+    {
+      title: "OGWave",
+      category: "Web Application",
+      description: "OGWave web application login and user access portal.",
+      stack: ["Web Application"],
+      repository: null,
+      demo: "https://ogwave.com/login",
+      icon: "Globe",
+    },
+    {
+      title: "Personal Portfolio",
+      category: "Frontend Web Development",
+      description: "Responsive React and TypeScript portfolio featuring professional background, projects, skills and contact details.",
+      stack: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+      repository: null,
+      demo: "https://thangaraja-manohasan-portfolio-y63u.vercel.app/",
+      icon: "Code",
+    },
+    {
+      title: "GourmetDash Food Ordering Wireframe",
+      category: "UI/UX Design",
+      description: "Figma food-ordering wireframe exploring menu browsing, ordering flow and mobile-first checkout experience.",
+      stack: ["Figma", "Wireframing", "UI/UX"],
+      repository: null,
+      demo: "https://www.figma.com/design/1GUqiUDRNYHJRuSfrUa6w3/GourmetDash?node-id=0-1&t=gYhEPn37qwijRzx6-1",
+      icon: "Figma",
+    },
+  ];
+
   return (
     <div className="min-h-screen bg-background text-foreground transition-colors duration-300">
       {/* Navigation Bar */}
@@ -680,11 +792,17 @@ ${contactForm.message}
                     "HTML5",
                     "CSS3",
                     "JavaScript",
+                    "TypeScript",
+                    "React",
+                    "Vite",
                     "Bootstrap 5",
                     "Tailwind CSS",
                     "Responsive Design",
+                    "Mobile-First Design",
                     "UI/UX Design",
-                    "Animation Interfaces",
+                    "Figma",
+                    "Framer Motion",
+                    "Accessibility Basics",
                   ].map((skill, idx) => (
                     <Badge
                       key={idx}
@@ -715,12 +833,19 @@ ${contactForm.message}
                   {[
                     "PHP",
                     "Core PHP",
+                    "Laravel",
+                    "Laravel Blade",
                     "MySQL",
                     "MariaDB",
+                    "SQL Server",
+                    "SQL",
                     "Database Design",
+                    "REST APIs",
                     "CRUD Systems",
                     "Authentication",
+                    "Role-Based Access",
                     "Admin Dashboards",
+                    "Stripe Integration",
                   ].map((skill, idx) => (
                     <Badge
                       key={idx}
@@ -749,6 +874,7 @@ ${contactForm.message}
                 <div className="flex flex-wrap gap-2 pt-2">
                   {[
                     "JavaScript",
+                    "TypeScript",
                     "PHP",
                     "C# (WinForms)",
                     "SQL",
@@ -757,8 +883,13 @@ ${contactForm.message}
                     "VS Code",
                     "Visual Studio",
                     "XAMPP",
+                    "Composer",
+                    "npm",
+                    "pnpm",
+                    "Postman",
                     "Figma",
                     "Photoshop",
+                    "WordPress",
                   ].map((skill, idx) => (
                     <Badge
                       key={idx}
@@ -786,14 +917,21 @@ ${contactForm.message}
                 </p>
                 <div className="flex flex-wrap gap-2 pt-2">
                   {[
+                    "React",
+                    "Framer Motion",
                     "AOS",
                     "Swiper.js",
                     "Chart.js",
                     "PHPMailer",
+                    "EmailJS",
                     "Stripe API",
                     "Google Maps API",
                     "Weather API",
                     "VirusTotal API",
+                    "QR Code Integration",
+                    "WhatsApp Links",
+                    "Firebase",
+                    "Supabase",
                   ].map((skill, idx) => (
                     <Badge
                       key={idx}
@@ -825,8 +963,15 @@ ${contactForm.message}
                     "Printer Troubleshooting",
                     "Peripheral Support",
                     "System Diagnosis",
+                    "Operating System Installation",
+                    "Software Installation",
                     "Basic Networking",
+                    "LAN Configuration",
+                    "RJ-45 Cabling",
                     "Cloud Operations",
+                    "cPanel Hosting",
+                    "Vercel Deployment",
+                    "SSH Basics",
                   ].map((skill, idx) => (
                     <Badge
                       key={idx}
@@ -861,6 +1006,10 @@ ${contactForm.message}
                     "Problem Solving",
                     "Leadership",
                     "Team Collaboration",
+                    "System Analysis & Design",
+                    "Technical Documentation",
+                    "Client Communication",
+                    "Project Planning",
                   ].map((skill, idx) => (
                     <Badge
                       key={idx}
@@ -1135,320 +1284,77 @@ ${contactForm.message}
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Project 1 */}
-            <Card className="group overflow-hidden border border-border bg-background shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col">
-              {/* Replace the sample preview in public/projects with your project screenshot */}
-              <div className="relative aspect-[16/10] overflow-hidden border-b border-border/60 bg-secondary">
-                <img
-                  src="/projects/webcraft-creations.png"
-                  alt="WebCraft Creations Agency project preview"
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 to-transparent" />
-              </div>
-              <CardContent className="p-6 space-y-4 flex-1">
-                <div className="flex items-center justify-between">
-                  <Badge
-                    variant="outline"
-                    className="text-blue-600 border-blue-200 bg-blue-50 dark:bg-blue-950"
-                  >
-                    Startup Project
-                  </Badge>
-                  <Globe className="w-5 h-5 text-blue-600" />
-                </div>
-                <h4 className="text-xl font-bold font-heading">
-                  WebCraft Creations Agency
-                </h4>
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  Digital solutions agency platform featuring client management,
-                  service request system, payment integration, invoice
-                  generation, and custom customer dashboard.
-                </p>
-                <div className="flex flex-wrap gap-1.5 pt-2">
-                  {["HTML", "CSS", "JS"].map((t, idx) => (
-                    <span
-                      key={idx}
-                      className="text-[10px] px-2 py-0.5 rounded bg-secondary font-medium"
-                    >
-                      {t}
-                    </span>
-                  ))}
-                </div>
+            {portfolioProjects.map((project) => {
+              const ProjectIcon =
+                project.icon === "Figma" ? Figma :
+                project.icon === "Database" ? Database :
+                project.icon === "Wrench" ? Wrench :
+                project.icon === "GraduationCap" ? GraduationCap :
+                project.icon === "Laptop" ? Laptop :
+                project.icon === "Terminal" ? Terminal :
+                project.icon === "Code" ? Code : Globe;
 
-                <div className="flex items-center gap-3 pt-3 border-t border-border mt-2">
-                  <a
-                    href="https://github.com/thangarajamanohasan/WebCraft_Creations.git"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-blue-600 transition-colors"
-                  >
-                    <Github className="w-4 h-4" />
-                    <span>Repository</span>
-                  </a>
-
-                  <a
-                    href="https://web-craft-creations.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-700 transition-colors ml-auto"
-                  >
-                    <span>Live Demo</span>
-                    <ExternalLink className="w-4 h-4" />
-                  </a>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Project 2 */}
-            <Card className="group overflow-hidden border border-border bg-background shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col">
-              {/* Replace the sample preview in public/projects with your project screenshot */}
-              <div className="relative aspect-[16/10] overflow-hidden border-b border-border/60 bg-secondary">
-                <img
-                  src="/projects/tea-trails.png"
-                  alt="Tea Trails Community Tours website preview"
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 to-transparent" />
-              </div>
-              <CardContent className="p-6 space-y-4 flex-1">
-                <div className="flex items-center justify-between">
-                  <Badge
-                    variant="outline"
-                    className="text-blue-600 border-blue-200 bg-blue-50 dark:bg-blue-950"
-                  >
-                    Real Business System
-                  </Badge>
-                  <Globe className="w-5 h-5 text-blue-600" />
-                </div>
-                <h4 className="text-xl font-bold font-heading">
-                  Tea Trails Community Tours
-                </h4>
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  Tourism management system offering room, package, and vehicle
-                  bookings, customer reviews, admin management dashboards,
-                  availability checking, and WhatsApp confirmation.
-                </p>
-                <div className="flex flex-wrap gap-1.5 pt-2">
-                  {["PHP", "MySQL", "Tailwind CSS", "WhatsApp API"].map(
-                    (t, idx) => (
-                      <span
-                        key={idx}
-                        className="text-[10px] px-2 py-0.5 rounded bg-secondary font-medium"
+              return (
+                <Card
+                  key={project.title}
+                  className="group overflow-hidden border border-border bg-background shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col"
+                >
+                  <CardContent className="p-6 space-y-4 flex-1 flex flex-col">
+                    <div className="flex items-center justify-between gap-3">
+                      <Badge
+                        variant="outline"
+                        className="text-blue-600 border-blue-200 bg-blue-50 dark:bg-blue-950"
                       >
-                        {t}
-                      </span>
-                    )
-                  )}
-                </div>
-
-                <div className="flex items-center gap-3 pt-3 border-t border-border mt-2">
-                  <a
-                    href="https://github.com/thangarajamanohasan/WebCraft_Creations.git"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-blue-600 transition-colors"
-                  >
-                    <Github className="w-4 h-4" />
-                    <span>Repository</span>
-                  </a>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Project 3 */}
-            <Card className="group overflow-hidden border border-border bg-background shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col">
-              {/* Replace the sample preview in public/projects with your project screenshot */}
-              <div className="relative aspect-[16/10] overflow-hidden border-b border-border/60 bg-secondary">
-                <img
-                  src="/projects/personal-portfolio.png"
-                  alt="Personal Portfolio website preview"
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 to-transparent" />
-              </div>
-              <CardContent className="p-6 space-y-4 flex-1">
-                <div className="flex items-center justify-between">
-                  <Badge
-                    variant="outline"
-                    className="text-blue-600 border-blue-200 bg-blue-50 dark:bg-blue-950"
-                  >
-                    Frontend Web Development
-                  </Badge>
-                  <Globe className="w-5 h-5 text-blue-600" />
-                </div>
-                <h4 className="text-xl font-bold font-heading">
-                  Personal Portfolio
-                </h4>
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  A modern, responsive personal portfolio website built with
-                  React, TypeScript, Tailwind CSS, and Vite to showcase my
-                  skills, projects, certifications, and professional profile. It
-                  demonstrates component-based development, responsive design,
-                  and modern UI/UX principles.
-                </p>
-                <div className="flex flex-wrap gap-1.5 pt-2">
-                  {["React", "TypeScript", "Tailwind CSS", "Vite"].map(
-                    (t, idx) => (
-                      <span
-                        key={idx}
-                        className="text-[10px] px-2 py-0.5 rounded bg-secondary font-medium"
-                      >
-                        {t}
-                      </span>
-                    )
-                  )}
-                </div>
-
-                <div className="flex items-center gap-3 pt-3 border-t border-border mt-2">
-                  <a
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-blue-600 transition-colors"
-                  >
-                    <span>What you're looking at right now!</span>
-                  </a>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="group overflow-hidden border border-border bg-background shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col">
-              {/* Replace the sample preview in public/projects with your project screenshot */}
-              <div className="relative aspect-[16/10] overflow-hidden border-b border-border/60 bg-secondary">
-                <img
-                  src="/projects/food-ordering-wireframe.png"
-                  alt="Food Ordering System Figma wireframe preview"
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 to-transparent" />
-              </div>
-              <CardContent className="p-6 space-y-4 flex-1">
-                <div className="flex items-center justify-between">
-                  <Badge
-                    variant="outline"
-                    className="text-blue-600 border-blue-200 bg-blue-50 dark:bg-blue-950"
-                  >
-                    UI/UX Design
-                  </Badge>
-                  <Figma className="w-5 h-5 text-blue-600" />
-                </div>
-
-                <h4 className="text-xl font-bold font-heading">
-                  Food Ordering System Wireframe
-                </h4>
-
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  Professional food ordering application wireframe designed in
-                  Figma, featuring an intuitive user flow, modern mobile-first
-                  interface, and a seamless ordering experience from menu
-                  browsing to checkout.
-                </p>
-
-                <div className="flex flex-wrap gap-1.5 pt-2">
-                  {["Figma", "Wireframe", "UI/UX", "Prototype"].map(
-                    (t, idx) => (
-                      <span
-                        key={idx}
-                        className="text-[10px] px-2 py-0.5 rounded bg-secondary font-medium"
-                      >
-                        {t}
-                      </span>
-                    )
-                  )}
-                </div>
-
-                <div className="flex items-center gap-3 pt-3 border-t border-border mt-2">
-                  <a
-                    href="https://www.figma.com/design/1GUqiUDRNYHJRuSfrUa6w3/GourmetDash?node-id=0-1&t=gYhEPn37qwijRzx6-1"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-blue-600 transition-colors"
-                  >
-                    <Figma className="w-4 h-4" />
-                    <span>View Design</span>
-                  </a>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Project 4 */}
-            <Card className="group overflow-hidden border border-border bg-background shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col">
-              {/* Replace the sample preview in public/projects with your project screenshot */}
-              <div className="relative aspect-[16/10] overflow-hidden border-b border-border/60 bg-secondary">
-                <img
-                  src="/projects/student-qr-attendance.png"
-                  alt="Student QR Attendance System dashboard preview"
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 to-transparent" />
-              </div>
-              <CardContent className="p-6 space-y-4 flex-1">
-                <div className="flex items-center justify-between">
-                  <Badge
-                    variant="outline"
-                    className="text-blue-600 border-blue-200 bg-blue-50 dark:bg-blue-950"
-                  >
-                    Automation Project
-                  </Badge>
-                  <Terminal className="w-5 h-5 text-blue-600" />
-                </div>
-                <h4 className="text-xl font-bold font-heading">
-                  Student QR Attendance System
-                </h4>
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  Digital attendance solution allowing quick QR code attendance
-                  marking, student identification, digital tracking, and
-                  automated workflow.
-                </p>
-                <div className="flex flex-wrap gap-1.5 pt-2">
-                  {["HTML", "CSS", "JavaScript", "QR Scanner API"].map(
-                    (t, idx) => (
-                      <span
-                        key={idx}
-                        className="text-[10px] px-2 py-0.5 rounded bg-secondary font-medium"
-                      >
-                        {t}
-                      </span>
-                    )
-                  )}
-                </div>
-
-                <div className="flex items-center gap-3 pt-3 border-t border-border mt-2">
-                  <a
-                    href="https://github.com/thangarajamanohasan/StudentQRAttendance.git"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-blue-600 transition-colors"
-                  >
-                    <Github className="w-4 h-4" />
-                    <span>Repository</span>
-                  </a>
-
-                  <a
-                    href="https://student-qr-attendance.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-700 transition-colors ml-auto"
-                  >
-                    <span>Live Demo</span>
-                    <ExternalLink className="w-4 h-4" />
-                  </a>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Project 5 */}
-            
+                        {project.category}
+                      </Badge>
+                      <ProjectIcon className="w-5 h-5 shrink-0 text-blue-600" />
+                    </div>
+                    <h4 className="text-xl font-bold font-heading">
+                      {project.title}
+                    </h4>
+                    <p className="text-xs text-muted-foreground leading-relaxed flex-1">
+                      {project.description}
+                    </p>
+                    <div className="flex flex-wrap gap-1.5 pt-2">
+                      {project.stack.map((tech) => (
+                        <span
+                          key={tech}
+                          className="text-[10px] px-2 py-0.5 rounded bg-secondary font-medium"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                    {(project.repository || project.demo) && (
+                      <div className="flex flex-wrap items-center gap-3 pt-3 border-t border-border mt-2">
+                        {project.repository && (
+                          <a
+                            href={project.repository}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-blue-600 transition-colors"
+                          >
+                            <Github className="w-4 h-4" />
+                            <span>Repository</span>
+                          </a>
+                        )}
+                        {project.demo && (
+                          <a
+                            href={project.demo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-700 transition-colors ml-auto"
+                          >
+                            <span>{project.icon === "Figma" ? "View Design" : project.title === "OGWave" ? "Open Login" : "Live Demo"}</span>
+                            <ExternalLink className="w-4 h-4" />
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </CardContent>
+                </Card>
+              );
+            })}
           </div>
         </div>
       </motion.section>
