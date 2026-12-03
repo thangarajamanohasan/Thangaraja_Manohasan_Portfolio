@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
-import { Figma } from "lucide-react";
+import PortfolioVoiceAssistant from "@/components/PortfolioVoiceAssistant";
+import { ArrowUp, Figma } from "lucide-react";
 import { motion } from "framer-motion";
 import {
   Code,
@@ -42,7 +43,7 @@ import { Badge } from "@/components/ui/badge";
 import { toast } from "sonner";
 
 export default function Home() {
-  const [darkMode, setDarkMode] = useState(false);
+  const [darkMode, setDarkMode] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("all");
   const [contactForm, setContactForm] = useState({
@@ -131,6 +132,36 @@ Portfolio: Modern Minimal Tech Portfolio`;
     if (savedReviews) {
       setReviews(JSON.parse(savedReviews));
     }
+  }, []);
+
+  useEffect(() => {
+    const elements = document.querySelectorAll(
+      "header, section > div > div > *, section .grid > *, section form > *, footer > div > *"
+    );
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("scroll-revealed");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px",
+      }
+    );
+
+    elements.forEach((element) => {
+      element.classList.add("scroll-reveal");
+      observer.observe(element);
+    });
+
+    return () => {
+      observer.disconnect();
+    };
   }, []);
 
   const handleReviewSubmit = (e: React.FormEvent) => {
@@ -226,7 +257,7 @@ ${contactForm.message}
       description: "Digital solutions and web development brand showcasing website, UI/UX, and business application services.",
       stack: ["HTML", "CSS", "JavaScript"],
       repository: "https://github.com/thangarajamanohasan/WebCraft_Creations.git",
-      demo: "https://web-craft-creations.vercel.app/",
+      demo: "https://web-craft-creations-z6vr.vercel.app/",
       icon: "Globe",
     },
     {
@@ -1287,12 +1318,12 @@ ${contactForm.message}
             {portfolioProjects.map((project) => {
               const ProjectIcon =
                 project.icon === "Figma" ? Figma :
-                project.icon === "Database" ? Database :
-                project.icon === "Wrench" ? Wrench :
-                project.icon === "GraduationCap" ? GraduationCap :
-                project.icon === "Laptop" ? Laptop :
-                project.icon === "Terminal" ? Terminal :
-                project.icon === "Code" ? Code : Globe;
+                  project.icon === "Database" ? Database :
+                    project.icon === "Wrench" ? Wrench :
+                      project.icon === "GraduationCap" ? GraduationCap :
+                        project.icon === "Laptop" ? Laptop :
+                          project.icon === "Terminal" ? Terminal :
+                            project.icon === "Code" ? Code : Globe;
 
               return (
                 <Card
@@ -1751,28 +1782,152 @@ ${contactForm.message}
         </div>
       </motion.section>
 
+
       {/* Footer */}
-      <footer className="py-8 bg-background border-t border-border">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="text-center sm:text-left">
-            <p className="text-sm font-medium text-foreground">
-              © 2026 Thangaraja Manohasan
-            </p>
-            <p className="text-xs text-muted-foreground">
-              Software Developer • PHP Developer • UI/UX Designer
-            </p>
+
+      <footer className="relative mt-24 overflow-hidden border-t border-white/10 bg-[#080D1A] text-white">
+        {/* Background decoration */}
+        <div className="pointer-events-none absolute -top-32 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-blue-600/10 blur-[100px]" />
+
+        <div className="relative mx-auto max-w-7xl px-6 py-14 md:px-10">
+          <div className="grid grid-cols-1 gap-12 md:grid-cols-3">
+
+            {/* Brand */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7 }}
+            >
+              <a href="#" className="inline-block text-2xl font-bold tracking-wide">
+                <span className="text-blue-500">Thangaraja Manohasan</span>
+                <span className="text-white"></span>
+              </a>
+
+              <p className="mt-4 max-w-sm text-sm leading-7 text-gray-400">
+                Software Developer passionate about building modern web applications,
+                creating meaningful digital experiences, and turning ideas into reality.
+              </p>
+
+              <p className="mt-5 text-sm font-medium text-blue-400">
+                Where Creativity Meets Technology.
+              </p>
+            </motion.div>
+
+            {/* Quick Links */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7, delay: 0.15 }}
+            >
+              <h3 className="mb-5 text-lg font-semibold">Quick Links</h3>
+
+              <div className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm text-gray-400">
+                {[
+                  ["Home", "#home"],
+                  ["About", "#about"],
+                  ["Skills", "#skills"],
+                  ["Education", "#education"],
+                  ["Experience", "#experience"],
+                  ["Projects", "#projects"],
+                  ["Services", "#services"],
+                  ["Contact", "#contact"],
+                ].map(([label, href]) => (
+                  <a
+                    key={label}
+                    href={href}
+                    className="transition-all duration-300 hover:translate-x-1 hover:text-blue-400"
+                  >
+                    {label}
+                  </a>
+                ))}
+              </div>
+
+            </motion.div>
+
+            {/* Connect */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7, delay: 0.3 }}
+            >
+              <h3 className="mb-5 text-lg font-semibold">Let's Connect</h3>
+
+              <p className="mb-5 text-sm leading-6 text-gray-400">
+                Have a project or an opportunity in mind? Let's connect and create
+                something meaningful together.
+              </p>
+
+              <div className="flex items-center gap-3">
+                <a
+                  href="https://github.com/thangarajamanohasan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500 hover:bg-blue-500"
+                >
+                  <Github size={19} />
+                </a>
+
+                <a
+                  href="#contact"
+                  aria-label="Contact"
+                  className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500 hover:bg-blue-500"
+                >
+                  <Mail size={19} />
+                </a>
+
+                <a
+                  href="#home"
+                  aria-label="Portfolio"
+                  className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500 hover:bg-blue-500"
+                >
+                  <Globe size={19} />
+                </a>
+              </div>
+            </motion.div>
           </div>
 
-          <div className="text-center sm:text-right">
-            <p className="text-xs text-muted-foreground">
-              Building scalable, user-focused digital experiences.
+          {/* Divider */}
+          <div className="my-10 border-t border-white/10" />
+
+          {/* Bottom section */}
+          <motion.div
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="flex flex-col items-center justify-between gap-5 text-center md:flex-row md:text-left"
+          >
+            <p className="text-sm text-gray-500">
+              © {new Date().getFullYear()} Thangaraja Manohasan. All rights reserved.
             </p>
-            <p className="text-xs text-muted-foreground">
-              Designed & Developed by Mano.
+
+            <p className="text-sm text-gray-500">
+              Designed & Developed by{" "}
+              <a
+                href="#home"
+                className="font-semibold text-blue-400 transition-colors hover:text-blue-300"
+              >
+                Mano
+              </a>
             </p>
-          </div>
+
+            <button
+              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+              aria-label="Back to top"
+              className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500 hover:bg-blue-500"
+            >
+              <ArrowUp size={19} />
+            </button>
+          </motion.div>
         </div>
       </footer>
+      {/* AI Assistant: rendered outside the footer and page sections.
+          Its own root element controls fixed viewport positioning. */}
+      <PortfolioVoiceAssistant />
     </div>
   );
 }

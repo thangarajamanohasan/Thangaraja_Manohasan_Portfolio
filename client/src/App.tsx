@@ -1,3 +1,4 @@
+
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
@@ -6,7 +7,7 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import PersonSchema from "./components/SEO";
-
+import PortfolioIntro from "./components/PortfolioIntro";
 
 function Router() {
   return (
@@ -26,23 +27,26 @@ function Router() {
 
 function App() {
   return (
-    
     <>
-    <PersonSchema />
-    <ErrorBoundary>
-      <ThemeProvider
-        defaultTheme="light"
-        // switchable
-      >
-        <TooltipProvider>
-          <Toaster />
-          <Router />
-        </TooltipProvider>
-      </ThemeProvider>
-    </ErrorBoundary>
-     </>
-  );
+      <PersonSchema />
 
+      <ErrorBoundary>
+        <ThemeProvider
+          defaultTheme="light"
+        // switchable
+        >
+          <TooltipProvider>
+            <Toaster />
+
+            <PortfolioIntro>
+              <Router />
+            </PortfolioIntro>
+
+          </TooltipProvider>
+        </ThemeProvider>
+      </ErrorBoundary>
+    </>
+  );
 }
 
 export default App;
