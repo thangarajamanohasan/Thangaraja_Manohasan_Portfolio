@@ -42,6 +42,36 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { toast } from "sonner";
 
+
+const portfolioFaqs = [
+  {
+    question: "Who is Thangaraja Manohasan?",
+    answer:
+      "Thangaraja Manohasan, also known as Mano, is a Web Developer and Software Engineering Intern from Sri Lanka. He develops websites, web applications, database-driven systems, and digital solutions.",
+  },
+  {
+    question: "What technologies does Mano work with?",
+    answer:
+      "Mano works with React, TypeScript, JavaScript, PHP, Laravel, MySQL, HTML, CSS, Tailwind CSS, and UI/UX design tools such as Figma.",
+  },
+  {
+    question: "Where is Mano currently working?",
+    answer:
+      "Mano is undertaking a Software Engineering Internship at GoSetup Private Limited from October 2026 to March 2027.",
+  },
+  {
+    question: "What projects has Mano developed?",
+    answer:
+      "His portfolio includes web development projects, booking platforms, QR attendance systems, student management applications, UI/UX designs, and database-driven business systems.",
+  },
+  {
+    question: "How can I contact Mano for a project?",
+    answer:
+      "You can contact Mano by email at donalmano2743@gmail.com or through the contact form and professional social media links on his portfolio website.",
+  },
+];
+
+
 export default function Home() {
   const [darkMode, setDarkMode] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -61,6 +91,38 @@ export default function Home() {
       document.documentElement.classList.remove("dark");
     }
   }, [darkMode]);
+  useEffect(() => {
+    const scriptId = "portfolio-faq-schema";
+
+    const existingScript = document.getElementById(scriptId);
+    if (existingScript) {
+      existingScript.remove();
+    }
+
+    const faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: portfolioFaqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer,
+        },
+      })),
+    };
+
+    const script = document.createElement("script");
+    script.id = scriptId;
+    script.type = "application/ld+json";
+    script.textContent = JSON.stringify(faqSchema);
+
+    document.head.appendChild(script);
+
+    return () => {
+      script.remove();
+    };
+  }, []);
 
   const toggleDarkMode = () => {
     setDarkMode(!darkMode);
@@ -332,15 +394,15 @@ ${contactForm.message}
       demo: null,
       icon: "Database",
     },
- /*   {
-      title: "OGWave",
-      category: "Web Application",
-      description: "OGWave web application login and user access portal.",
-      stack: ["Web Application"],
-      repository: null,
-      demo: "https://ogwave.com/login",
-      icon: "Globe",
-    },*/
+    /*   {
+         title: "OGWave",
+         category: "Web Application",
+         description: "OGWave web application login and user access portal.",
+         stack: ["Web Application"],
+         repository: null,
+         demo: "https://ogwave.com/login",
+         icon: "Globe",
+       },*/
     {
       title: "Personal Portfolio",
       category: "Frontend Web Development",
@@ -362,7 +424,10 @@ ${contactForm.message}
   ];
 
   return (
-    <div className="min-h-screen bg-background text-foreground transition-colors duration-300">
+    <div
+      id="home"
+      className="min-h-screen bg-background text-foreground transition-colors duration-300"
+    >
       {/* Navigation Bar */}
       <header className="sticky top-0 z-50 bg-background/90 backdrop-blur-md border-b border-border shadow-xs">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
@@ -417,6 +482,13 @@ ${contactForm.message}
               className="text-muted-foreground hover:text-blue-600 transition-colors"
             >
               Services
+            </a>
+
+            <a
+              href="#faq"
+              className="text-muted-foreground hover:text-blue-600 transition-colors"
+            >
+              FAQ
             </a>
             <a
               href="#contact"
@@ -527,6 +599,14 @@ ${contactForm.message}
                 className="px-3 py-2 rounded-md hover:bg-secondary"
               >
                 Services
+              </a>
+
+              <a
+                href="#faq"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3 py-2 rounded-md hover:bg-secondary"
+              >
+                FAQ
               </a>
               <a
                 href="#contact"
@@ -1190,7 +1270,7 @@ ${contactForm.message}
       </motion.section>
 
       {/* Professional Experience & Training */}
-            {/* Professional Experience & Training */}
+      {/* Professional Experience & Training */}
       <motion.section
         id="experience"
         className="py-20 bg-card border-y border-border"
@@ -1603,6 +1683,52 @@ ${contactForm.message}
         </div>
       </motion.section>
 
+      {/* FAQ Section */}
+      <motion.section
+        id="faq"
+        className="py-20 bg-card border-y border-border"
+        initial={{ opacity: 0, y: 80 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        viewport={{ once: true }}
+      >
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto space-y-3 mb-12">
+            <h2 className="text-xs font-bold tracking-widest text-blue-600 uppercase font-heading">
+              Frequently Asked Questions
+            </h2>
+
+            <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight font-heading">
+              About Mano
+            </h3>
+
+            <p className="text-muted-foreground text-base">
+              Learn more about my professional background, technical skills,
+              projects, and how to get in touch.
+            </p>
+          </div>
+
+          <div className="max-w-3xl mx-auto space-y-4">
+            {portfolioFaqs.map((faq, index) => (
+              <Card
+                key={index}
+                className="border border-border bg-background shadow-sm"
+              >
+                <CardContent className="p-5 sm:p-6">
+                  <h4 className="font-bold text-base sm:text-lg font-heading">
+                    {faq.question}
+                  </h4>
+
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </motion.section>
+
       {/* Contact Section */}
       <motion.section
         id="contact"
@@ -1968,6 +2094,7 @@ ${contactForm.message}
                   ["Experience", "#experience"],
                   ["Projects", "#projects"],
                   ["Services", "#services"],
+                  ["FAQ", "#faq"],
                   ["Contact", "#contact"],
                 ].map(([label, href]) => (
                   <a
