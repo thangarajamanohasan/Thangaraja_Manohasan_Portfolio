@@ -364,7 +364,7 @@ const knowledge: KnowledgeItem[] = [
       "software projects",
     ],
     answer:
-      "Mano has worked on WebCraft Creations, PiriShine, CleanFlow CRM, Tea Trail Community Tours, Autocare Hub, Visual Grid Academy Attendance System, Skills International Student System, Student QR Attendance System, TVTC Registration System, OGWave and his personal portfolio. He has also created the GourmetDash UI/UX wireframe. You can explore the Projects section of his portfolio.",
+      "Mano has worked on WebCraft Creations, Tea Trail Community Tours, Autocare Hub, Visual Grid Academy Attendance System, Skills International Student System, Student QR Attendance System, TVTC Registration System and his personal portfolio. He has also created the GourmetDash UI/UX wireframe. You can explore the Projects section of his portfolio.",
   },
 
   {
