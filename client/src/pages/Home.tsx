@@ -332,7 +332,7 @@ ${contactForm.message}
       demo: null,
       icon: "Database",
     },
-    {
+ /*   {
       title: "OGWave",
       category: "Web Application",
       description: "OGWave web application login and user access portal.",
@@ -340,7 +340,7 @@ ${contactForm.message}
       repository: null,
       demo: "https://ogwave.com/login",
       icon: "Globe",
-    },
+    },*/
     {
       title: "Personal Portfolio",
       category: "Frontend Web Development",
