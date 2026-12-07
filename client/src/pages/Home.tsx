@@ -260,24 +260,24 @@ ${contactForm.message}
       demo: "https://web-craft-creations-z6vr.vercel.app/",
       icon: "Globe",
     },
-  /*  {
-      title: "PiriShine Facility Management",
-      category: "Business Website",
-      description: "Sri Lankan facility management website with service information, About, FAQ, contact and customer enquiries.",
-      stack: ["React", "JavaScript", "Web Design"],
-      repository: null,
-      demo: "https://pirishine.com/",
-      icon: "Globe",
-    },
-    {
-      title: "PiriShine / CleanFlow CRM",
-      category: "Business Management System",
-      description: "Laravel-based cleaning-services CRM covering customers, employees, leads, quotations, contracts, invoices, inventory and operational workflows.",
-      stack: ["Laravel", "PHP", "MySQL", "Blade"],
-      repository: null,
-      demo: null,
-      icon: "Database",
-    },*/
+    /*  {
+        title: "PiriShine Facility Management",
+        category: "Business Website",
+        description: "Sri Lankan facility management website with service information, About, FAQ, contact and customer enquiries.",
+        stack: ["React", "JavaScript", "Web Design"],
+        repository: null,
+        demo: "https://pirishine.com/",
+        icon: "Globe",
+      },
+      {
+        title: "PiriShine / CleanFlow CRM",
+        category: "Business Management System",
+        description: "Laravel-based cleaning-services CRM covering customers, employees, leads, quotations, contracts, invoices, inventory and operational workflows.",
+        stack: ["Laravel", "PHP", "MySQL", "Blade"],
+        repository: null,
+        demo: null,
+        icon: "Database",
+      },*/
     {
       title: "Tea Trail Community Tours",
       category: "Tourism Booking Platform",
@@ -614,7 +614,9 @@ ${contactForm.message}
                     HND IT
                   </div>
                   <div className="text-xs text-muted-foreground font-medium">
-                    SLIATE Student
+                    SLIATE HND IT
+                    <br />
+                    2024 – 2026
                   </div>
                 </div>
                 <div>
@@ -1091,7 +1093,7 @@ ${contactForm.message}
                 <div className="relative space-y-2">
                   <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-card"></div>
                   <span className="text-xs font-bold px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">
-                    Present
+                    September 2024 – September 2026
                   </span>
                   <h5 className="font-bold text-lg font-heading">
                     Higher National Diploma in IT (HND IT)
@@ -1188,6 +1190,7 @@ ${contactForm.message}
       </motion.section>
 
       {/* Professional Experience & Training */}
+            {/* Professional Experience & Training */}
       <motion.section
         id="experience"
         className="py-20 bg-card border-y border-border"
@@ -1201,22 +1204,104 @@ ${contactForm.message}
             <h2 className="text-xs font-bold tracking-widest text-blue-600 uppercase font-heading">
               Career History
             </h2>
+
             <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight font-heading">
               Professional Experience & Training
             </h3>
+
             <p className="text-muted-foreground text-base">
-              Real-world industry practice, technical training workshops, and
-              startup development.
+              Industry experience, software development, technical training,
+              and professional learning.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            {/* GoSetup Software Engineering Internship */}
+            <Card className="border border-blue-500/30 bg-card shadow-xs hover:shadow-md transition-shadow">
+              <CardContent className="p-6 space-y-4">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-md bg-blue-600 text-white">
+                    Software Engineering Intern
+                  </span>
+
+                  <Code className="w-5 h-5 text-blue-600 shrink-0" />
+                </div>
+
+                <div>
+                  <h4 className="text-xl font-bold font-heading">
+                    Software Engineering Intern
+                  </h4>
+
+                  <a
+                    href="https://gosetup.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-700"
+                  >
+                    GoSetup Private Limited
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                </div>
+
+                <div className="flex flex-wrap gap-2">
+                  <Badge variant="secondary">Oct 1, 2026 – Mar 31, 2027</Badge>
+                  <Badge variant="outline">Hybrid / Remote</Badge>
+                </div>
+
+                <p className="text-xs text-muted-foreground leading-relaxed">
+                  Currently undertaking a Software Engineering Internship at
+                  GoSetup Private Limited, contributing to software development
+                  activities, research, testing, and team-based projects.
+                </p>
+
+                <ul className="text-xs text-muted-foreground leading-relaxed list-disc pl-5 space-y-1">
+                  <li>
+                    Learning and applying software development frameworks and
+                    industry best practices.
+                  </li>
+                  <li>
+                    Participating in team projects and development activities.
+                  </li>
+                  <li>
+                    Performing QA testing, identifying bugs, and preparing
+                    test cases and bug reports.
+                  </li>
+                  <li>
+                    Exploring Flutter mobile application development.
+                  </li>
+                  <li>
+                    Understanding business requirements, algorithms, and
+                    technical solutions.
+                  </li>
+                  <li>
+                    Participating in research, technical training, and
+                    continuous learning.
+                  </li>
+                </ul>
+
+                <div className="pt-3 border-t border-border">
+                  <a
+                    href="https://gosetup.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-xs font-semibold text-blue-600 hover:text-blue-700"
+                  >
+                    Visit GoSetup
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* IT Solutions & Technical Support */}
             <Card className="border border-border bg-card shadow-xs hover:shadow-md transition-shadow">
               <CardContent className="p-6 space-y-4">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">
                     IT Solutions
                   </span>
+
                   <Wrench className="w-5 h-5 text-blue-600" />
                 </div>
 
@@ -1224,6 +1309,7 @@ ${contactForm.message}
                   <h4 className="text-xl font-bold font-heading">
                     IT Solutions & Technical Support
                   </h4>
+
                   <p className="text-xs font-semibold text-blue-600">
                     Professional IT Services
                   </p>
@@ -1239,22 +1325,27 @@ ${contactForm.message}
               </CardContent>
             </Card>
 
+            {/* Technical Workshop Trainer */}
             <Card className="border border-border bg-card shadow-xs hover:shadow-md transition-shadow">
               <CardContent className="p-6 space-y-4">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">
                     Recent
                   </span>
+
                   <Wrench className="w-5 h-5 text-blue-600" />
                 </div>
+
                 <div>
                   <h4 className="text-xl font-bold font-heading">
                     Technical Workshop Trainer
                   </h4>
+
                   <p className="text-xs font-semibold text-blue-600">
                     Thondaman Vocational Training Centre
                   </p>
                 </div>
+
                 <p className="text-xs text-muted-foreground leading-relaxed">
                   Conducted one-day specialized technical workshops for the last
                   06 batches covering computer system networks, hardware
@@ -1264,22 +1355,27 @@ ${contactForm.message}
               </CardContent>
             </Card>
 
+            {/* IT Support Trainee */}
             <Card className="border border-border bg-card shadow-xs hover:shadow-md transition-shadow">
               <CardContent className="p-6 space-y-4">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">
                     06 Months
                   </span>
+
                   <Laptop className="w-5 h-5 text-blue-600" />
                 </div>
+
                 <div>
                   <h4 className="text-xl font-bold font-heading">
                     IT Support Trainee
                   </h4>
+
                   <p className="text-xs font-semibold text-blue-600">
-                    Rechal Printers - Talwakelle
+                    Rechal Printers - Talawakelle
                   </p>
                 </div>
+
                 <p className="text-xs text-muted-foreground leading-relaxed">
                   Gained hands-on industrial training in printer maintenance,
                   hardware troubleshooting, computer support, customer
@@ -1287,6 +1383,46 @@ ${contactForm.message}
                 </p>
               </CardContent>
             </Card>
+          </div>
+
+          {/* GoSetup Labs Location */}
+          <div className="mt-16">
+            <div className="text-center max-w-3xl mx-auto space-y-3 mb-8">
+              <h4 className="text-2xl sm:text-3xl font-extrabold font-heading">
+                GoSetup Labs
+              </h4>
+
+              <p className="text-muted-foreground text-sm">
+                Research, development, and innovation environment at GoSetup.
+              </p>
+
+              <a
+                href="https://gosetup.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700"
+              >
+                GoSetup Official Website
+                <ExternalLink className="w-4 h-4" />
+              </a>
+            </div>
+
+            <div className="overflow-hidden rounded-2xl border border-border bg-background shadow-sm">
+              <iframe
+                title="GoSetup Labs Google Maps Location"
+                src="https://www.google.com/maps?q=GoSetup%20Labs%20Colombo%20Sri%20Lanka&output=embed"
+                width="100%"
+                height="400"
+                style={{ border: 0 }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              ></iframe>
+            </div>
+
+            <p className="text-xs text-muted-foreground text-center mt-3">
+              Google Maps location search for GoSetup Labs, Colombo, Sri Lanka.
+            </p>
           </div>
         </div>
       </motion.section>
