@@ -260,7 +260,7 @@ ${contactForm.message}
       demo: "https://web-craft-creations-z6vr.vercel.app/",
       icon: "Globe",
     },
-    {
+  /*  {
       title: "PiriShine Facility Management",
       category: "Business Website",
       description: "Sri Lankan facility management website with service information, About, FAQ, contact and customer enquiries.",
@@ -277,7 +277,7 @@ ${contactForm.message}
       repository: null,
       demo: null,
       icon: "Database",
-    },
+    },*/
     {
       title: "Tea Trail Community Tours",
       category: "Tourism Booking Platform",
