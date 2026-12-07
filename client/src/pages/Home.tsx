@@ -318,7 +318,6 @@ ${contactForm.message}
       category: "Startup Project",
       description: "Digital solutions and web development brand showcasing website, UI/UX, and business application services.",
       stack: ["HTML", "CSS", "JavaScript"],
-      repository: "https://github.com/thangarajamanohasan/WebCraft_Creations.git",
       demo: "https://web-craft-creations-z6vr.vercel.app/",
       icon: "Globe",
     },
@@ -345,8 +344,6 @@ ${contactForm.message}
       category: "Tourism Booking Platform",
       description: "Room, travel-package and vehicle bookings with availability checks, Stripe checkout, reviews, WhatsApp confirmations and an admin dashboard.",
       stack: ["PHP", "MySQL", "Stripe", "JavaScript"],
-      repository: null,
-      demo: null,
       icon: "Globe",
     },
     {
@@ -354,8 +351,6 @@ ${contactForm.message}
       category: "Automotive Booking System",
       description: "Vehicle, garage and service booking platform with payment processing, invoices and management dashboards.",
       stack: ["PHP", "MySQL", "Stripe"],
-      repository: null,
-      demo: null,
       icon: "Wrench",
     },
     {
@@ -363,8 +358,6 @@ ${contactForm.message}
       category: "Education Management System",
       description: "Student and class attendance platform featuring QR check-in, teacher and class management and administrative controls.",
       stack: ["PHP", "MySQL", "QR Codes"],
-      repository: null,
-      demo: null,
       icon: "GraduationCap",
     },
     {
@@ -372,8 +365,6 @@ ${contactForm.message}
       category: "Desktop Application",
       description: "Windows Forms student registration and programme management software integrated with SQL Server.",
       stack: ["C#", "WinForms", "SQL Server"],
-      repository: null,
-      demo: null,
       icon: "Laptop",
     },
     {
@@ -381,7 +372,6 @@ ${contactForm.message}
       category: "Automation Project",
       description: "Browser-based QR attendance prototype for scanning, recording and tracking student attendance.",
       stack: ["HTML", "CSS", "JavaScript", "QR Codes"],
-      repository: "https://github.com/thangarajamanohasan/StudentQRAttendance.git",
       demo: "https://student-qr-attendance.vercel.app/",
       icon: "Terminal",
     },
@@ -390,8 +380,6 @@ ${contactForm.message}
       category: "Student Registration",
       description: "Web-based vocational training student registration and data management system.",
       stack: ["PHP", "MySQL", "HTML", "CSS"],
-      repository: null,
-      demo: null,
       icon: "Database",
     },
     /*   {
@@ -1576,7 +1564,7 @@ ${contactForm.message}
                       <div className="flex flex-wrap items-center gap-3 pt-3 border-t border-border mt-2">
                         {project.repository && (
                           <a
-                            href={project.repository}
+                            href="#"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-blue-600 transition-colors"
